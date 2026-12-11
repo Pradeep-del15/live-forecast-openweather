@@ -1,5 +1,3 @@
-# live-forecast-openweather
-
 # Weather App with Live OpenWeather API
 
 # Features
