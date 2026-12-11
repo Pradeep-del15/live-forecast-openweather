@@ -126,9 +126,3 @@ weather_app_project/
 - [ ] Submit the code and README without exposing the API key.
 - [ ] Include a short note: "The API key is stored in a local `.env` file, loaded with python-dotenv, and excluded from version control using `.gitignore`."
 
-## API endpoints used
-
-- Current weather: `https://api.openweathermap.org/data/2.5/weather`
-- Five-day forecast: `https://api.openweathermap.org/data/2.5/forecast`
-
-Both requests use `units=metric` so temperatures are displayed in Celsius.
